@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAD Drafter UK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="/">CAD Drafter UK</a></h1>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/architectural-drafting/">Architectural Drafting</a></li>
+          <li><a href="/mep-drafting/">MEP Drafting</a></li>
+          <li><a href="/shop-drawings/">Shop Drawings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero">
+      <div class="container">
+        <h2>Welcome to CAD Drafter UK</h2>
+        <p>Your expert partner in Architectural, MEP & Shop Drawing services.</p>
+      </div>
+    </section>
+
+    <section id="architectural" class="service-section">
+      <div class="container">
+        <h3>Architectural Drafting</h3>
+        <p>Architectural drafting services, plans, elevations, sections, 3D modelling, etc.</p>
+        <a class="btn" href="/architectural-drafting/">Learn more</a>
+      </div>
+    </section>
+
+    <section id="mep" class="service-section alternate">
+      <div class="container">
+        <h3>MEP Drafting</h3>
+        <p>Mechanical, Electrical & Plumbing drafting, MEP coordination, etc.</p>
+        <a class="btn" href="/mep-drafting/">Learn more</a>
+      </div>
+    </section>
+
+    <section id="shop" class="service-section">
+      <div class="container">
+        <h3>Shop Drawings</h3>
+        <p>Detailed shop drawings for fabrication, installation & construction.</p>
+        <a class="btn" href="/shop-drawings/">Learn more</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> CAD Drafter UK. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
